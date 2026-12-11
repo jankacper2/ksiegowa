@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pl" data-kontakt="A">
+<html lang="pl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;1,8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="biurototal.css?v=1">
+  <link rel="stylesheet" href="biurototal.css?v=2">
 </head>
 <body>
 
@@ -31,7 +31,7 @@
     <nav class="nav__links">
       <a href="#o-nas">O nas</a>
       <a href="#uslugi">Usługi</a>
-      <a href="#jak-zaczynamy">Jak zaczynamy</a>
+      <a href="#cennik">Cennik</a>
       <a href="#pytania">Pytania</a>
       <a href="#kontakt">Kontakt</a>
       <span class="nav__sep" aria-hidden="true"></span>
@@ -49,8 +49,7 @@
 <div class="first">
 <section class="hero">
   <div class="hero__media">
-    <!-- Zdjęcie wybierane w panelu wariantów (img/hero-*.jpg) -->
-    <img class="js-hero" src="img/hero-1.jpg" alt="Księgowa przy biurku w biurze TOTAL" width="1774" height="887">
+    <img src="img/hero-1.jpg" alt="Księgowa przy biurku w biurze TOTAL" width="1774" height="887">
   </div>
   <div class="wrap hero__content">
     <p class="hero__kicker">
@@ -58,78 +57,41 @@
       Rodzinne biuro rachunkowe · Gdańsk
     </p>
     <h1>Księgowość <em class="brush">po ludzku.</em></h1>
-    <p class="hero__lead">Doświadczenie mamy i nowoczesne podejście córki. A dla Ciebie jedna stała osoba, która zna Twoją firmę.</p>
+    <p class="hero__lead">Prowadzimy małe firmy tak, jak chcielibyśmy, żeby ktoś prowadził nasze: spokojnie, terminowo i&nbsp;bez ukrytych opłat.</p>
     <div class="hero__cta">
       <a href="#kontakt" class="btn">Porozmawiajmy</a>
-      <a href="#jak-zaczynamy" class="btn btn--outline">Jak zacząć współpracę</a>
+      <a href="#cennik" class="btn btn--outline">Zobacz cennik</a>
     </div>
   </div>
 </section>
 
-<!-- ============ GRANATOWY PASEK — WARIANTY ============ -->
-<!-- A: liczby -->
-<section class="band band--stats" data-group="pasek" data-v="A" aria-label="W liczbach">
-  <div class="wrap band__inner band__inner--4">
-    <div class="band__item"><strong class="stat__num">30+</strong><span class="stat__txt">lat doświadczenia</span></div>
-    <div class="band__item"><strong class="stat__num">2</strong><span class="stat__txt">księgowe w biurze</span></div>
-    <div class="band__item"><strong class="stat__num">1</strong><span class="stat__txt">stały kontakt dla Ciebie</span></div>
-    <div class="band__item"><strong class="stat__num">0 zł</strong><span class="stat__txt">ukrytych opłat</span></div>
-  </div>
-</section>
-
-<!-- B: ptaszki z logo -->
-<section class="band band--ticks" data-group="pasek" data-v="B" hidden aria-label="Co Ci obiecujemy">
+<!-- ============ GRANATOWY PASEK ============ -->
+<section class="band band--ticks" aria-label="Co Ci obiecujemy">
   <div class="wrap band__inner band__inner--4">
     <div class="band__item"><svg class="tick__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="8" width="22" height="22" rx="3.5"/><path d="M6.5 17.5l6.5 6.5L30.5 2.5"/></svg><h3>Odpowiedź tego samego dnia</h3></div>
     <div class="band__item"><svg class="tick__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="8" width="22" height="22" rx="3.5"/><path d="M6.5 17.5l6.5 6.5L30.5 2.5"/></svg><h3>Jedna stała osoba</h3></div>
     <div class="band__item"><svg class="tick__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="8" width="22" height="22" rx="3.5"/><path d="M6.5 17.5l6.5 6.5L30.5 2.5"/></svg><h3>Pilnujemy terminów</h3></div>
-    <div class="band__item"><svg class="tick__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="8" width="22" height="22" rx="3.5"/><path d="M6.5 17.5l6.5 6.5L30.5 2.5"/></svg><h3>Przejmujemy dokumenty</h3></div>
-  </div>
-</section>
-
-<!-- C: jedno zdanie -->
-<section class="quote-band" data-group="pasek" data-v="C" hidden>
-  <div class="wrap"><p>Dzwonisz — odbiera <em>księgowa</em>, nie infolinia.</p></div>
-</section>
-
-<!-- D: ikony z hasłami -->
-<section class="band band--icons" data-group="pasek" data-v="D" hidden aria-label="Co Ci obiecujemy">
-  <div class="wrap band__inner band__inner--4">
-    <div class="band__item"><svg class="i i--lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><h3>Odpowiedź tego samego dnia</h3></div>
-    <div class="band__item"><svg class="i i--lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg><h3>Jedna stała osoba</h3></div>
-    <div class="band__item"><svg class="i i--lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg><h3>Pilnujemy terminów</h3></div>
-    <div class="band__item"><svg class="i i--lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg><h3>Przejmujemy dokumenty</h3></div>
+    <div class="band__item"><svg class="tick__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="8" width="22" height="22" rx="3.5"/><path d="M6.5 17.5l6.5 6.5L30.5 2.5"/></svg><h3>30+ lat doświadczenia na rynku</h3></div>
   </div>
 </section>
 </div>
 
-<!-- ============ DWA POKOLENIA — WARIANTY ============ -->
-<!-- Zdjęcie wybierane w panelu (img/razem-*.jpg). Do potwierdzenia z Klaudią: imię mamy, daty, cytat -->
-<div id="o-nas">
-  <!-- A: zdjęcie obok tekstu -->
-  <section class="duo" data-group="onas" data-v="A">
-    <div class="wrap duo__grid">
-      <div class="duo__img"><img class="js-onas" src="img/razem-1.jpg" alt="Mama i córka przy wspólnym biurku w biurze TOTAL" width="1536" height="1024" loading="lazy"></div>
-      <div>
-        <h2 class="brush-line">Dwa pokolenia <br>przy jednym biurku.</h2>
-        <p class="duo__line">Mama i córka. 30 lat doświadczenia i świeże spojrzenie.</p>
-        <p class="signature">Anna i Klaudia</p>
-      </div>
+<!-- ============ DWA POKOLENIA (O NAS) ============ -->
+<section class="duo" id="o-nas">
+  <div class="wrap duo__grid">
+    <div class="duo__img"><img src="img/razem-1.jpg" alt="Anna i Klaudia przy wspólnym biurku w biurze TOTAL" width="1536" height="1024" loading="lazy"></div>
+    <div>
+      <h2 class="brush-line">Dwa pokolenia <br>przy jednym biurku.</h2>
+      <p class="duo__text">TOTAL to rodzinne biuro rachunkowe z&nbsp;Gdańska. Anna prowadziła własne biuro od 1998 do 2011 roku. W&nbsp;2011 roku Klaudia otworzyła TOTAL, które działa do dziś, i&nbsp;teraz pracujemy w&nbsp;nim razem. Mama wnosi lata praktyki, córka KSeF, e&#8209;Doręczenia i&nbsp;programy w&nbsp;chmurze. Jesteśmy małym biurem i&nbsp;chcemy nim zostać: znamy każdego klienta, a&nbsp;telefon zawsze odbiera księgowa.</p>
+      <p class="signature">Anna i Klaudia</p>
+      <!-- Przycisk otworzy później okno ze skanami dyplomów i certyfikatów -->
+      <button type="button" class="btn btn--outline duo__btn">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.2 13 7 22l5-3 5 3-1.2-9"/></svg>
+        Potwierdzenie kwalifikacji
+      </button>
     </div>
-  </section>
-
-  <!-- C: zdjęcie + cytat -->
-  <section class="duo" data-group="onas" data-v="C" hidden>
-    <div class="wrap duo__grid">
-      <div class="duo__img"><img class="js-onas" src="img/razem-1.jpg" alt="Mama i córka przy wspólnym biurku w biurze TOTAL" width="1536" height="1024" loading="lazy"></div>
-      <div>
-        <p class="eyebrow">Dwa pokolenia przy jednym biurku</p>
-        <blockquote class="bigquote bigquote--left">„Księgowości uczyłam się od mamy. Ona ode mnie — KSeF-u.”</blockquote>
-        <p class="signature">Klaudia</p>
-      </div>
-    </div>
-  </section>
-</div>
+  </div>
+</section>
 
 <!-- ============ USŁUGI ============ -->
 <section class="services" id="uslugi">
@@ -142,12 +104,13 @@
       <article class="service">
         <svg class="i i--xl" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>
         <h3>Księgowość</h3>
-        <p>Prowadzenie pełnej i uproszczonej księgowości, ewidencje, rozliczenia podatkowe i bieżąca kontrola finansów Twojej firmy.</p>
+        <p>Prowadzenie pełnej i uproszczonej księgowości, ewidencje, rozliczenia podatkowe i bieżąca kontrola finansów Twojej firmy. Także dla stowarzyszeń i&nbsp;fundacji.</p>
         <ul class="service__more" id="more-1" hidden>
           <li>KPiR, ryczałt i pełna księgowość</li>
           <li>VAT, JPK i e-faktury w KSeF</li>
           <li>roczne zeznania PIT i CIT</li>
           <li>sprawozdania finansowe</li>
+          <li>stowarzyszenia i fundacje</li>
         </ul>
         <button class="service__link" aria-expanded="false" aria-controls="more-1">Poznaj szczegóły <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </article>
@@ -191,63 +154,109 @@
   </div>
 </section>
 
-<!-- ============ DLA KOGO ============ -->
-<section class="audience" id="dla-kogo">
+<!-- ============ MAŁE FIRMY ============ -->
+<section class="small" id="male-firmy">
   <div class="wrap">
-    <div class="sec-head">
-      <h2 class="sec-title">Dla kogo</h2>
-      <p class="sec-sub">Najlepiej znamy się na małych firmach.</p>
+    <div class="small__grid">
+      <div class="sec-head">
+        <h2 class="sec-title">Małe firmy to nasza specjalność</h2>
+        <p class="small__q">Zakładasz nową firmę?<br>Prowadzisz lokalny biznes?<br>Pracujesz B2B?</p>
+      </div>
+      <div class="small__help">
+        <h3>Pomożemy Ci:</h3>
+        <ul class="small__list">
+          <li><svg class="tick__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="8" width="22" height="22" rx="3.5"/><path d="M6.5 17.5l6.5 6.5L30.5 2.5"/></svg><span>wybrać formę działalności</span></li>
+          <li><svg class="tick__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="8" width="22" height="22" rx="3.5"/><path d="M6.5 17.5l6.5 6.5L30.5 2.5"/></svg><span>zarejestrować działalność</span></li>
+          <li><svg class="tick__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="8" width="22" height="22" rx="3.5"/><path d="M6.5 17.5l6.5 6.5L30.5 2.5"/></svg><span>zarejestrować firmę do KSeF i&nbsp;nadać uprawnienia</span></li>
+          <li><svg class="tick__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="8" width="22" height="22" rx="3.5"/><path d="M6.5 17.5l6.5 6.5L30.5 2.5"/></svg><span>skonfigurować z&nbsp;KSeF program do fakturowania</span></li>
+          <li><svg class="tick__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="8" width="22" height="22" rx="3.5"/><path d="M6.5 17.5l6.5 6.5L30.5 2.5"/></svg><span>założyć skrzynkę do e&#8209;Doręczeń</span></li>
+          <li><svg class="tick__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="8" width="22" height="22" rx="3.5"/><path d="M6.5 17.5l6.5 6.5L30.5 2.5"/></svg><span>założyć profil zaufany</span></li>
+          <li><svg class="tick__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="8" width="22" height="22" rx="3.5"/><path d="M6.5 17.5l6.5 6.5L30.5 2.5"/></svg><span>wystawić pierwsze faktury</span></li>
+        </ul>
+      </div>
     </div>
-    <div class="audience__grid">
-      <div class="aud">
-        <h3>Zakładasz pierwszą firmę</h3>
-        <p>Pomożemy wybrać <strong>formę opodatkowania</strong>, zarejestrować działalność i ułożyć wszystko od pierwszego dnia.</p>
+
+    <div class="switch">
+      <div>
+        <h3>Nie musisz czekać do końca roku.</h3>
+        <p>Przenoszenie dokumentacji jest prostsze, niż myślisz. Pomożemy Ci w&nbsp;całym procesie przejścia z&nbsp;innego biura.</p>
       </div>
-      <div class="aud">
-        <h3>Pracujesz na B2B</h3>
-        <p>Programista, grafik, konsultant? Ryczałt czy liniowy, <strong>ZUS, ulgi</strong> — policzymy, co się bardziej opłaca.</p>
-      </div>
-      <div class="aud">
-        <h3>Prowadzisz lokalny biznes</h3>
-        <p>Sklep, gabinet, warsztat, usługi. Ogarniemy <strong>księgi, kasę fiskalną i pracowników</strong>, żebyś mógł zająć się klientami.</p>
-      </div>
-      <div class="aud">
-        <h3>Masz spółkę</h3>
-        <p>Pełna księgowość, <strong>sprawozdania finansowe</strong> i CIT dla małych spółek z o.o., z jasnym podsumowaniem co miesiąc.</p>
-      </div>
+      <a href="#kontakt" class="btn">Zacznijmy współpracę już dziś</a>
     </div>
   </div>
 </section>
 
-<!-- ============ JAK ZACZYNAMY ============ -->
-<section class="steps" id="jak-zaczynamy">
+<!-- ============ CENNIK ============ -->
+<section class="prices" id="cennik">
   <div class="wrap">
     <div class="sec-head">
-      <h2 class="sec-title">Jak zaczynamy</h2>
-      <p class="sec-sub">Zmiana biura jest prostsza, niż myślisz — najtrudniejszą część, czyli przejęcie dokumentów, bierzemy na siebie.</p>
+      <h2 class="sec-title">Cennik</h2>
+      <p class="sec-sub">Wszystkie ceny są cenami netto.</p>
     </div>
-    <ol class="steps__list">
-      <li>
-        <span class="steps__num">1</span>
-        <h3>Rozmawiamy</h3>
-        <p>W biurze albo przez telefon. Opowiadasz o firmie, my zadajemy pytania.</p>
-      </li>
-      <li>
-        <span class="steps__num">2</span>
-        <h3>Dostajesz wycenę</h3>
-        <p>Konkretną, na piśmie, bez ukrytych opłat.</p>
-      </li>
-      <li>
-        <span class="steps__num">3</span>
-        <h3>Przejmujemy dokumenty</h3>
-        <p>Sami kontaktujemy się z poprzednim biurem i zgłaszamy zmiany do urzędów.</p>
-      </li>
-      <li>
-        <span class="steps__num">4</span>
-        <h3>Masz spokój</h3>
-        <p>Co miesiąc przesyłasz dokumenty (zdjęcie z telefonu wystarczy), a resztą zajmujemy się my.</p>
-      </li>
-    </ol>
+    <div class="prices__grid">
+      <article class="price">
+        <h3>Ryczałt</h3>
+        <p class="price__amount"><small>od</small> 300&nbsp;zł</p>
+        <p class="price__unit">netto / miesiąc</p>
+        <ul class="price__list">
+          <li>do 10 dokumentów</li>
+          <li>ewidencja przychodów</li>
+          <li>zaliczka na podatek PPE</li>
+          <li>rozliczenia PIT-28</li>
+          <li>rozliczenia ZUS przedsiębiorcy</li>
+          <li>program do wystawiania faktur</li>
+          <li>korespondencja z US i ZUS</li>
+          <li>bieżące wsparcie księgowe</li>
+        </ul>
+      </article>
+      <article class="price">
+        <h3>PKPiR</h3>
+        <p class="price__amount"><small>od</small> 350&nbsp;zł</p>
+        <p class="price__unit">netto / miesiąc</p>
+        <ul class="price__list">
+          <li>do 10 dokumentów</li>
+          <li>książka przychodów i rozchodów</li>
+          <li>zaliczka na podatek dochodowy</li>
+          <li>rozliczenia PIT-36, PIT-36L</li>
+          <li>rozliczenia ZUS przedsiębiorcy</li>
+          <li>program do wystawiania faktur</li>
+          <li>korespondencja z US i ZUS</li>
+          <li>bieżące wsparcie księgowe</li>
+        </ul>
+      </article>
+      <article class="price">
+        <h3>Księgi handlowe</h3>
+        <p class="price__amount"><small>od</small> 700&nbsp;zł</p>
+        <p class="price__unit">netto / miesiąc</p>
+        <ul class="price__list">
+          <li>do 20 zapisów księgowych</li>
+          <li>księgi rachunkowe spółek i OF</li>
+          <li>uzgadnianie rozrachunków</li>
+          <li>uzgadnianie magazynów</li>
+          <li>zaliczka na podatek dochodowy</li>
+          <li>rozliczenia CIT-8, PIT-36L</li>
+          <li>program do wystawiania faktur</li>
+          <li>korespondencja z US i ZUS</li>
+          <li>bieżące wsparcie księgowe</li>
+        </ul>
+      </article>
+      <article class="price">
+        <h3>Kadry i płace</h3>
+        <p class="price__amount"><small>od</small> 70&nbsp;zł</p>
+        <p class="price__unit">netto / miesiąc za pracownika</p>
+        <ul class="price__list">
+          <li>prowadzenie akt pracowniczych</li>
+          <li>ewidencja urlopów i zasiłków</li>
+          <li>naliczanie list płac i wynagrodzeń</li>
+          <li>rozliczenia PIT-4, ZUS DRA</li>
+          <li>wsparcie w przypadku kontroli PIP</li>
+          <li>sporządzanie m.in. IWA, ZCNA, Z-3</li>
+          <li>deklaracje PIT-11, PIT-4R</li>
+          <li>odpowiedzi na pisma komornicze</li>
+        </ul>
+      </article>
+    </div>
+    <p class="prices__note">Każda firma jest trochę inna, więc dokładną kwotę ustalimy po krótkiej rozmowie. <a href="#kontakt">Zapytaj o&nbsp;wycenę</a></p>
   </div>
 </section>
 
@@ -255,17 +264,13 @@
 <section class="faq" id="pytania">
   <div class="wrap faq__wrap">
     <div class="sec-head">
-      <h2 class="sec-title">Pytania</h2>
+      <h2 class="sec-title">Najczęściej zadawane pytania</h2>
       <p class="sec-note">Nie ma tu Twojego pytania? <a href="#kontakt">Po prostu napisz.</a></p>
     </div>
     <div class="faq__list">
-      <div class="faq__price">
-        <span>Ile to kosztuje?</span>
-        <a href="#kontakt" class="btn btn--sm">Zapytaj o wycenę</a>
-      </div>
       <details>
         <summary>Czy muszę przychodzić do biura?</summary>
-        <p>Nie. Dokumenty możesz przesyłać mailem albo zdjęciem z telefonu, a rozmawiać przez telefon. Jeśli wolisz spotkać się osobiście — zapraszamy na Marynarki Polskiej.</p>
+        <p>Nie. Co miesiąc pobieramy dokumenty bezpośrednio z&nbsp;KSeF. Resztę możesz wysłać skanem lub zdjęciem na maila, zostawić na portierni (dostęp 24/7) albo nadać tradycyjną pocztą. Jeśli wolisz spotkać się osobiście, zapraszamy na Marynarki Polskiej.</p>
       </details>
       <details>
         <summary>Co, jeśli moja księgowa będzie na urlopie albo zachoruje?</summary>
@@ -277,7 +282,12 @@
       </details>
       <details>
         <summary>Czy biuro ma ubezpieczenie OC?</summary>
-        <p>Tak, mamy obowiązkowe ubezpieczenie OC biura rachunkowego. Jeśli popełnimy błąd, odpowiadamy za niego my, nie Ty.</p>
+        <p>Tak, mamy zawodowe ubezpieczenie OC w&nbsp;PZU. Jeśli popełnimy błąd, odpowiadamy za niego my, nie Ty. Nasze polisy:</p>
+        <ul class="faq__polisy">
+          <li><strong>1009060042</strong> OC przedsiębiorcy prowadzącego usługowo księgi handlowe</li>
+          <li><strong>1009060067</strong> OC przedsiębiorcy wykonującego określone czynności doradztwa podatkowego</li>
+          <li><strong>1009060015</strong> OC przedsiębiorcy prowadzącego obsługę kadrowo-płacową</li>
+        </ul>
       </details>
       <details>
         <summary>Pracujecie tylko z firmami z Gdańska?</summary>
@@ -285,7 +295,7 @@
       </details>
       <details>
         <summary>Dopiero myślę o założeniu firmy. Możemy porozmawiać?</summary>
-        <p>Jasne. Na pierwszej rozmowie podpowiemy, jaka forma działalności i opodatkowania będzie dla Ciebie najkorzystniejsza.</p>
+        <p>Jasne. Proponujemy darmową konsultację, na której wspólnie przeliczymy opłacalność tego przedsięwzięcia i&nbsp;podpowiemy, jaka forma działalności i&nbsp;opodatkowania będzie dla Ciebie najkorzystniejsza.</p>
       </details>
     </div>
   </div>
@@ -305,7 +315,7 @@
         </li>
         <li>
           <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-          <a href="mailto:totalau@wp.pl">totalau@wp.pl</a>
+          <a href="mailto:ksiegowosctotal@gmail.com">ksiegowosctotal@gmail.com</a>
         </li>
         <li>
           <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -321,7 +331,7 @@
       </div>
     </div>
 
-    <form class="contact__form" action="mailto:totalau@wp.pl" method="post" enctype="text/plain">
+    <form class="contact__form" action="mailto:ksiegowosctotal@gmail.com" method="post" enctype="text/plain">
       <label>Imię i nazwisko
         <input type="text" name="imie" required>
       </label>
@@ -363,7 +373,7 @@
     </div>
     <div class="footer__item">
       <svg class="i i--lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-      <a href="mailto:totalau@wp.pl">totalau@wp.pl</a>
+      <a href="mailto:ksiegowosctotal@gmail.com">ksiegowosctotal@gmail.com</a>
     </div>
     <div class="footer__item">
       <svg class="i i--lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -398,92 +408,6 @@
     btn.setAttribute('aria-expanded', open);
     btn.firstChild.textContent = open ? 'Zwiń ' : 'Poznaj szczegóły ';
   }));
-
-  // ===== Przełączniki wariantów (tylko na czas wybierania) =====
-  // Link z wyborem: biurototal.html?zdjecie=3&pasek=B&onas=A&onasfoto=2
-  // Dopisz &czysto, żeby ukryć pływający panel z wariantami.
-  const heroPhotos = { 1: 'img/hero-1.jpg', 2: 'img/hero-2.jpg', 3: 'img/hero-3.jpg' };
-  const duoPhotos = { 1: 'img/razem-1.jpg', 4: 'img/razem-4.jpg' };
-  const mini = src => src.startsWith('img/') ? src.replace('img/', 'img/mini/') : src;
-  const GROUPS = {
-    zdjecie:  { label: 'Zdjęcie w hero', photos: heroPhotos, target: '.js-hero' },
-    pasek:    { label: 'Granatowy pasek', opts: { A: 'Liczby', B: 'Ptaszki z logo', C: 'Jedno zdanie', D: 'Ikony z hasłami' } },
-    onas:     { label: 'Dwa pokolenia — układ', opts: { A: 'Zdjęcie obok tekstu', C: 'Zdjęcie + cytat' } },
-    onasfoto: { label: 'Dwa pokolenia — zdjęcie', photos: duoPhotos, target: '.js-onas' }
-  };
-  for (const g in GROUPS) if (GROUPS[g].photos) GROUPS[g].opts = GROUPS[g].photos;
-
-  const params = new URLSearchParams(location.search);
-  const clean = params.has('czysto');
-  const state = {};
-  for (const g in GROUPS) {
-    const v = (params.get(g) || '').toUpperCase();
-    state[g] = GROUPS[g].opts[v] ? v : Object.keys(GROUPS[g].opts)[0];
-  }
-
-  function applyVariants() {
-    for (const g in state) {
-      document.documentElement.dataset[g] = state[g];
-      if (GROUPS[g].photos) {
-        document.querySelectorAll(GROUPS[g].target).forEach(img => { img.src = GROUPS[g].photos[state[g]]; });
-      } else {
-        document.querySelectorAll(`[data-group="${g}"]`).forEach(el => { el.hidden = el.dataset.v !== state[g]; });
-      }
-      document.querySelectorAll(`.vpanel [data-g="${g}"] button[data-v]`).forEach(b => b.setAttribute('aria-pressed', b.dataset.v === state[g]));
-    }
-    let q = Object.keys(state).map(g => `${g}=${state[g]}`).join('&');
-    if (clean) q += '&czysto';
-    history.replaceState(null, '', '?' + q + location.hash);
-  }
-
-  // Pokazuje na ekranie sekcję, której dotyczy przełącznik
-  function showSection(g, onlyIfHidden) {
-    const el = GROUPS[g].target
-      ? [...document.querySelectorAll(GROUPS[g].target)].find(i => i.offsetParent)
-      : document.querySelector(`[data-group="${g}"]:not([hidden])`);
-    if (!el) return;
-    const r = el.getBoundingClientRect();
-    if (onlyIfHidden && r.top >= 76 && r.top < innerHeight * .8) return;
-    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  }
-
-  // Pływający panel z boku (tylko na komputerze)
-  if (!clean) {
-    const panel = document.createElement('aside');
-    panel.className = 'vpanel';
-    let collapsed = false;
-    try { collapsed = localStorage.getItem('vpanel-zwiniety') === '1'; } catch (e) {}
-    panel.classList.toggle('is-collapsed', collapsed);
-    panel.innerHTML = `<button type="button" class="vpanel__head" aria-expanded="${!collapsed}">Warianty <span aria-hidden="true">▾</span></button>
-      <div class="vpanel__body">` +
-      Object.entries(GROUPS).map(([g, grp]) => `<div class="vpanel__group" data-g="${g}">
-        <button type="button" class="vpanel__label" title="Przewiń do tej sekcji">${grp.label} ↓</button>
-        <div class="vpanel__opts${grp.photos ? ' vpanel__opts--photos' : ''}">` +
-        Object.entries(grp.opts).map(([v, t]) => grp.photos
-          ? `<button type="button" data-v="${v}" title="${v === 'P' ? 'Poprzednie zdjęcie' : 'Zdjęcie ' + v}"><img src="${mini(t)}" alt=""><b>${v}</b></button>`
-          : `<button type="button" data-v="${v}"><b>${v}</b> ${t}</button>`).join('') +
-        `</div></div>`).join('') + `</div>`;
-    document.body.appendChild(panel);
-
-    panel.addEventListener('click', e => {
-      if (e.target.closest('.vpanel__head')) {
-        const c = panel.classList.toggle('is-collapsed');
-        panel.querySelector('.vpanel__head').setAttribute('aria-expanded', !c);
-        try { localStorage.setItem('vpanel-zwiniety', c ? '1' : '0'); } catch (err) {}
-        return;
-      }
-      const group = e.target.closest('.vpanel__group');
-      if (!group) return;
-      const g = group.dataset.g;
-      if (e.target.closest('.vpanel__label')) { showSection(g); return; }
-      const b = e.target.closest('button[data-v]');
-      if (!b) return;
-      state[g] = b.dataset.v;
-      applyVariants();
-      showSection(g, true);
-    });
-  }
-  applyVariants();
 
   // Ptaszki z logo rysują się, gdy pasek pojawi się na ekranie
   const tickObs = new IntersectionObserver(entries => entries.forEach(en => {
